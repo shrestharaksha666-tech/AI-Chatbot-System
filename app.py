@@ -3,6 +3,10 @@ from textblob import TextBlob
 import pandas as pd
 import matplotlib.pyplot as plt
 from datetime import datetime
+import nltk
+
+nltk.download('punkt_tab')
+nltk.download('punkt')
 
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
